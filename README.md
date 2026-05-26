@@ -1,2 +1,4 @@
 # Modelos-de-ensamble
-Comparar distintos modelos clasificatorios de ensamble para predecir la variable AHD a partir de un conjunto de datos clínicos. Se busca implementar correctamente los modelos, evaluar su desempeño mediante validación simple y analizar cuál ofrece mejores resultados en términos de exactitud, precisión, exhaustividad y F1.
+Realizará un análisis orientado al modelado supervisado. Para ello, deberá importar el dataset en un entorno de programación, explorar brevemente su estructura y preparar los datos para el entrenamiento de modelos clasificatorios de ensamble, excluyendo explícitamente las variables fbs y ExAng del conjunto de predictores.
+
+Posteriormente, deberá dividir el conjunto de datos en subconjuntos de entrenamiento y prueba, por ejemplo, 70 %–30 % u 80 %–20 %, entrenar diferentes modelos de ensamble y evaluar su desempeño mediante métricas apropiadas.
